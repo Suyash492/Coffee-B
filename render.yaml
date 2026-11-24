@@ -1,0 +1,78 @@
+# Render Blueprint for the backend API (https://render.com/docs/blueprint-spec).
+# Render > New > Blueprint > pick this repository. Values marked `sync: false` are
+# asked for during setup and stored only in Render, never in GitHub.
+services:
+  - type: web
+    name: elysian-roasters-api
+    runtime: python
+    region: singapore          # closest Render region to India
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn server:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9
+
+      # Database: MongoDB Atlas connection string (mongodb+srv://...)
+      - key: MONGO_URL
+        sync: false
+      - key: DB_NAME
+        value: elysian_roasters
+
+      # Your Vercel site, e.g. https://elysian-roasters.vercel.app
+      - key: FRONTEND_URL
+        sync: false
+      - key: CORS_ORIGINS
+        sync: false
+      # Allows Vercel preview deployments, e.g. https://elysian-roasters-.*\.vercel\.app
+      - key: CORS_ORIGIN_REGEX
+        sync: false
+      # This service's own address, e.g. https://elysian-roasters-api.onrender.com (enables payment webhooks)
+      - key: PUBLIC_API_URL
+        sync: false
+
+      # Generated once by Render and kept secret
+      - key: JWT_SECRET
+        generateValue: true
+      - key: ADMIN_API_KEY
+        generateValue: true
+
+      # Messaging: "console" shows login codes on screen. Testing only!
+      - key: SMS_PROVIDER
+        value: console
+      - key: WHATSAPP_PROVIDER
+        value: console
+
+      # Payments (Cashfree test mode until KYC is approved)
+      - key: PAYMENT_PROVIDER
+        value: cashfree
+      - key: CASHFREE_ENV
+        value: sandbox
+      - key: CASHFREE_APP_ID
+        sync: false
+      - key: CASHFREE_SECRET_KEY
+        sync: false
+
+      # Seller details for invoices and policy pages
+      - key: SELLER_NAME
+        value: Elysian Roasters
+      - key: SELLER_STATE
+        value: Karnataka
+      - key: SELLER_PINCODE
+        value: "560001"
+      - key: SELLER_CITY
+        value: Bengaluru
+      - key: SELLER_GSTIN
+        sync: false
+      - key: SELLER_ADDRESS
+        sync: false
+      - key: SELLER_EMAIL
+        sync: false
+      - key: SELLER_PHONE
+        sync: false
+      - key: SELLER_FSSAI
+        sync: false
+      - key: GRIEVANCE_OFFICER
+        sync: false

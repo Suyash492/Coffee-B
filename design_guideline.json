@@ -1,0 +1,56 @@
+{
+  "app_name": "Elysian Roasters",
+  "app_type": "e-commerce",
+  "theme": "Dark Luxury Artisan Coffeehouse & Roastery",
+  "typography": {
+    "heading": "Cormorant Garamond",
+    "body": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono"
+  },
+  "colors": {
+    "primary": "#D4AF37",
+    "secondary": "#C86D31",
+    "background": "#0C0A09",
+    "surface": "#1C1917",
+    "border": "#292524",
+    "text": "#FAFAF9",
+    "muted": "#A8A29E"
+  },
+  "grids": {
+    "bento_mode": "Tetris Asymmetric Grid",
+    "columns": "grid-cols-1 md:grid-cols-12",
+    "gap": "gap-8"
+  },
+  "layouts": {
+    "header": "Crystal Glass sticky nav with live cart drawer trigger & currency selector",
+    "hero": "Kinetic large editorial typography with signature on-load masked line-by-line reveal, spotlight real product photography, and 3D floating coffee bean parallax feel",
+    "catalog": "Interactive bean browser with origin filtering, roast level pills, tasting note tags, altitude indicators, and quick-add modal",
+    "subscriptions": "Tailored subscription builder (choose frequency, grind size, flavor profile, and bag size with instant discount calculation)",
+    "checkout": "Frictionless guest checkout with secure test Stripe integration, address lookup, order summary, and instant confetti confirmation"
+  },
+  "motion": {
+    "scroll": "Lenis smooth momentum scrolling",
+    "reveals": "Framer motion staggered scroll reveals and spotlight hover scaling",
+    "marquee": "Slow editorial organic stream marquee with serif glyph separators"
+  },
+  "accessibility": {
+    "apca_contrast": "WCAG AA / APCA compliant high contrast text over dark warm obsidian background",
+    "data_testid_convention": "All interactive elements include semantic kebab-case data-testid attributes"
+  },
+  "image_urls": {
+    "hero_bag": "https://images.unsplash.com/photo-1661669037570-72efa689b68d?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwxfHxzcGVjaWFsdHklMjBjb2ZmZWUlMjBiZWFucyUyMGFydGlzYW4lMjBiYWd8ZW58MHx8fHwxNzk1MzIzMDAwfDA&ixlib=rb-4.1.0&q=85",
+    "bag_alt": "https://images.pexels.com/photos/38648015/pexels-photo-38648015.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "beans_sack": "https://images.unsplash.com/photo-1759850845347-6212839b541c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNDR8MHwxfHNlYXJjaHwyfHxzcGVjaWFsdHklMjBjb2ZmZWUlMjBiZWFucyUyMGFydGlzYW4lMjBiYWd8ZW58MHx8fHwxNzk1MzIzMDAwfDA&ixlib=rb-4.1.0&q=85",
+    "cup_art": "https://images.unsplash.com/photo-1610632380989-680fe40816c6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwxfHxjb2ZmZWUlMjByb2FzdCUyMGN1cCUyMGJhcmlzdGElMjBsdXh1cnl8ZW58MHx8fHwxNzk1MzIzMDAwfDA&ixlib=rb-4.1.0&q=85",
+    "espresso_bar": "https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA3MDR8MHwxfHNlYXJjaHwyfHxjb2ZmZWUlMjByb2FzdCUyMGN1cCUyMGJhcmlzdGElMjBsdXh1cnl8ZW58MHx8fHwxNzk1MzIzMDAwfDA&ixlib=rb-4.1.0&q=85",
+    "plantation": "https://images.unsplash.com/photo-1515694590185-73647ba02c10?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2Mzl8MHwxfHNlYXJjaHwzfHxjb2ZmZWUlMjBwbGFudGF0aW9uJTIwb3JpZ2luJTIwYmVhbnN8ZW58MHx8fHwxNzk1MzIzMDAwfDA&ixlib=rb-4.1.0&q=85",
+    "berries": "https://images.pexels.com/photos/36040365/pexels-photo-36040365.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940"
+  },
+  "instructions_to_main_agent": "Build a world-class luxury specialty coffee e-commerce and subscription web application. Include gorgeous typography with Cormorant Garamond headings, interactive bean catalog with detailed modals (tasting notes, origin, altitude, brewing guidance), slide-over cart drawer, subscription builder, guest checkout with simulated secure Stripe modal and test card, slow editorial marquee, smooth Lenis scrolling, and robust data-testid attributes on all interactive elements.",
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "banned_fonts": ["Inter", "Roboto", "Open Sans", "Lato"],
+    "forbidden_colors": ["#7351B7", "#1B93A4"],
+    "no_transparent_header": "Headers and overlays must use solid or glassmorphism background with blur, never pure transparent.",
+    "interactive_requirements": "All interactive elements must have data-testid, clear focus states, and hover micro-animations."
+  }
+}
